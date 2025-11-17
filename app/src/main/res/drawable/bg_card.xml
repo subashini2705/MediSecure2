@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- white card background -->
+    <solid android:color="@color/white" />
+
+    <!-- rounded corners -->
+    <corners android:radius="12dp" />
+
+    <!-- subtle stroke (optional) -->
+    <stroke android:width="0.5dp" android:color="#11000000" />
+
+    <!-- padding only; layout size will be controlled by the view using this drawable -->
+    <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp" />
+</shape>

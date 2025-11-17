@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.medisecure">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_medical"
+        android:roundIcon="@drawable/ic_medical"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MediSecure">
+
+        <!-- Launcher activity: must be exported -->
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Internal activities: default to not exported -->
+        <activity android:name=".ui.MainActivity" android:exported="false" />
+        <activity android:name=".ui.AddMedicineActivity" android:exported="false" />
+        <activity android:name=".ui.DetailsActivity" android:exported="false" />
+        <activity android:name=".ui.PaymentActivity" android:exported="false" />
+
+    </application>
+
+</manifest>
